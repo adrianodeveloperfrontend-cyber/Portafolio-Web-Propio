@@ -1,0 +1,17 @@
+@media (max-width: 800px) {
+  .header-all h1 {
+    font-size: 15px;
+  }
+
+  .header-all {
+    height: 100px;
+  }
+
+  .contact-buttons {
+    width: 300px;
+    margin-left: 30px;
+  }
+  .contact-text {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,447 @@
+.header-all {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  background: linear-gradient(135deg, #6366f1, #2563eb);
+  color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-all h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.redirecciones a {
+  margin-left: 1.5rem;
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.redirecciones a::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #facc15;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.redirecciones a:hover {
+  color: #facc15;
+}
+
+.redirecciones a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .header-all {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .redirecciones {
+    margin-top: 0.8rem;
+  }
+  .redirecciones a {
+    margin-left: 0;
+    margin-right: 1rem;
+  }
+}
+
+/*content*/
+
+.Content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6rem 2rem;
+  background: #f4f6f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content-container {
+  max-width: 900px;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.content-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.laimagen {
+  margin-bottom: 2rem;
+}
+
+.laimagen .vector {
+  width: 150px;
+  height: auto;
+  border-radius: 50%;
+  border: 3px solid #6366f1;
+  padding: 5px;
+  transition: transform 0.3s;
+}
+
+.laimagen .vector:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+p {
+  font-size: 1rem;
+  color: #333333;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.buton-azul {
+  background: linear-gradient(135deg, #6366f1, #2563eb);
+  color: #ffffff;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.buton-azul:hover {
+  background: linear-gradient(135deg, #2563eb, #6366f1);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.buton-azul i {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .content-container {
+    padding: 2rem 1rem;
+  }
+  h2 {
+    font-size: 1.7rem;
+  }
+  p {
+    font-size: 0.95rem;
+  }
+  .botones {
+    flex-direction: column;
+  }
+  .botones .buton-azul {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* skills */
+.skills-section {
+  background: #f4f6f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.skills-section h2 {
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.skills-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.skill-card {
+  background: #ffffff;
+  border-radius: 15px;
+  width: 180px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  position: relative;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.skill-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s;
+}
+
+.skill-card:hover .skill-icon {
+  transform: scale(1.2);
+}
+
+.skill-bar {
+  background: #e5e7eb;
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0.5rem 0;
+}
+
+.skill-level {
+  height: 100%;
+  background: linear-gradient(135deg, #6366f1, #2563eb);
+  width: 0;
+  border-radius: 10px;
+  transition: width 1.5s ease-in-out;
+}
+
+.skill-percent {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .skill-card {
+    width: 140px;
+    margin-bottom: 1rem;
+  }
+  .skill-icon {
+    font-size: 2.5rem;
+  }
+}
+
+@keyframes fillSkill {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--width);
+  }
+}
+
+@media (max-width: 768px) {
+  .skill-card {
+    width: 140px;
+    margin-bottom: 1rem;
+  }
+  .skill-icon {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .skill-card {
+    width: 120px;
+  }
+  .skill-icon {
+    font-size: 2rem;
+  }
+}
+
+/*proyects*/
+.projects-section {
+  background: #f9fafb;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.projects-section h2 {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 300px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-body {
+  padding: 1rem;
+  text-align: center;
+}
+
+.project-body h4 {
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+}
+
+.project-body p {
+  font-size: 0.95rem;
+  color: #333333;
+  margin-bottom: 0.8rem;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.tech-badge {
+  background: #6366f1;
+  color: #ffffff;
+  padding: 0.3rem 0.7rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #2563eb);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #2563eb, #6366f1);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .project-card {
+    width: 90%;
+  }
+}
+
+/*contacto*/
+
+.contact-section {
+  background: linear-gradient(135deg, #6366f1, #2563eb);
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.contact-text {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  color: white;
+}
+
+.contact-buttons {
+  flex-wrap: wrap;
+}
+
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.contact-btn i {
+  font-size: 1.2rem;
+}
+
+.btn-github {
+  background: #333333;
+}
+
+.btn-github:hover {
+  background: #6e5494;
+  transform: translateY(-3px);
+}
+
+.btn-linkedin {
+  background: #0077b5;
+}
+
+.btn-linkedin:hover {
+  background: #00a0dc;
+  transform: translateY(-3px);
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: #ffffff;
+}
+
+.btn-whatsapp:hover {
+  background: #128c7e;
+  transform: translateY(-3px);
+}
+
+.btn-cv {
+  background: #facc15;
+  color: #2563eb;
+}
+
+.btn-cv:hover {
+  background: #eab308;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .contact-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
