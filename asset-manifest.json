@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Portafolio-Web-Propio/static/css/main.de62a5c7.css",
+    "main.js": "/Portafolio-Web-Propio/static/js/main.ced65bf9.js",
+    "index.html": "/Portafolio-Web-Propio/index.html",
+    "main.de62a5c7.css.map": "/Portafolio-Web-Propio/static/css/main.de62a5c7.css.map",
+    "main.ced65bf9.js.map": "/Portafolio-Web-Propio/static/js/main.ced65bf9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de62a5c7.css",
+    "static/js/main.ced65bf9.js"
+  ]
+}
